@@ -1,0 +1,10 @@
+#header{
+    background-color:aqua;
+    color: black;
+    font-size: 10vh;
+}
+.heading{
+    background-color: blue;
+    color: white;
+    text-shadow: 20;
+}
